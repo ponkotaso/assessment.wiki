@@ -5,4 +5,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[こちら] (Result)
+[こちら] (https://github.com/ponkotaso/assessment/wiki/Results)
